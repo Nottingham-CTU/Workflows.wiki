@@ -110,12 +110,12 @@ There are a few ways in which you can customise the output:
 * Include *output_start.html* and *output_end.html* files in the *tests* folder<br>
   The workflow generates the PDF from HTML. Using these files allows overriding the default styles
   and provides some control over the final look and feel of the file.
-* Using a `print` (echo) command starting with `SETDESC:`<br>
+* Using an `execute_script` (run script) command starting with `//SETDESC:`<br>
   Any text after the colon will replace the default text in the next screenshot.
-* Using a `print` (echo) command starting with `SAVEDESC:`<br>
+* Using an `execute_script` (run script) command starting with `//SAVEDESC:`<br>
   Any text after the colon will be added to the PDF without a screenshot.
 * Using a `send_keys` (type) command to type `SAVESCREENSHOT`<br>
   This will not enter the text but will instead add an additional screenshot of the target element.<br>
-  Use `SETDESC:` immediately before this to set the description for the screenshot.
+  Use `//SETDESC:` immediately before this to set the description for the screenshot.
 * Using `execute_script` instead of `click`/`send_keys` to perform an action if you want to skip an
   automatic screenshot.
